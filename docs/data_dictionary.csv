@@ -1,0 +1,48 @@
+﻿Variable,Group,Description,Unit,Storage dtype,Statistical type,ML Role
+unit,A,Engine identifier,-,float64,Categorical,Identifier
+cycle,A,Flight cycle number,cycles,float64,Discrete,Time index
+Fc,A,Flight class,-,float64,Ordinal,Context variable
+hs,A,Health state,-,float64,Binary,Excluded - health label
+alt,W,Flight altitude,ft,float64,Continuous,Feature
+Mach,W,Flight Mach number,-,float64,Continuous,Feature
+TRA,W,Throttle-resolver angle,%,float64,Continuous,Feature
+T2,W,Total temperature at fan inlet,°R,float64,Continuous,Feature
+T24,X_s,Total temperature at LPC outlet,°R,float64,Continuous,Feature
+T30,X_s,Total temperature at HPC outlet,°R,float64,Continuous,Feature
+T48,X_s,Total temperature at HPT outlet,°R,float64,Continuous,Feature
+T50,X_s,Total temperature at LPT outlet,°R,float64,Continuous,Feature
+P15,X_s,Total pressure in bypass duct,psia,float64,Continuous,Feature
+P2,X_s,Total pressure at fan inlet,psia,float64,Continuous,Feature
+P21,X_s,Total pressure at fan outlet,psia,float64,Continuous,Feature
+P24,X_s,Total pressure at LPC outlet,psia,float64,Continuous,Feature
+Ps30,X_s,Static pressure at HPC outlet,psia,float64,Continuous,Feature
+P40,X_s,Total pressure at burner outlet,psia,float64,Continuous,Feature
+P50,X_s,Total pressure at LPT outlet,psia,float64,Continuous,Feature
+Nf,X_s,Physical fan speed,rpm,float64,Continuous,Feature
+Nc,X_s,Physical core speed,rpm,float64,Continuous,Feature
+Wf,X_s,Fuel flow,lb/s,float64,Continuous,Feature
+T40,X_v,Total temperature at burner outlet,°R,float64,Continuous,Excluded - virtual sensor
+P30,X_v,Total pressure at HPC outlet,psia,float64,Continuous,Excluded - virtual sensor
+P45,X_v,Total pressure at HPT outlet,psia,float64,Continuous,Excluded - virtual sensor
+W21,X_v,Fan flow,lb/s,float64,Continuous,Excluded - virtual sensor
+W22,X_v,Flow out of LPC,lb/s,float64,Continuous,Excluded - virtual sensor
+W25,X_v,Flow into HPC,lb/s,float64,Continuous,Excluded - virtual sensor
+W31,X_v,HPT coolant bleed flow,lb/s,float64,Continuous,Excluded - virtual sensor
+W32,X_v,HPT coolant bleed flow,lb/s,float64,Continuous,Excluded - virtual sensor
+W48,X_v,Flow out of HPT,lb/s,float64,Continuous,Excluded - virtual sensor
+W50,X_v,Flow out of LPT,lb/s,float64,Continuous,Excluded - virtual sensor
+SmFan,X_v,Fan stall margin,-,float64,Continuous,Excluded - virtual sensor
+SmLPC,X_v,LPC stall margin,-,float64,Continuous,Excluded - virtual sensor
+SmHPC,X_v,HPC stall margin,-,float64,Continuous,Excluded - virtual sensor
+phi,X_v,Ratio of fuel flow to Ps30,lb/s/psi,float64,Continuous,Excluded - virtual sensor
+fan_eff_mod,T,fan efficiency modifier,-,float64,Continuous,Excluded - degradation parameter
+fan_flow_mod,T,fan flow modifier,-,float64,Continuous,Excluded - degradation parameter
+LPC_eff_mod,T,LPC efficiency modifier,-,float64,Continuous,Excluded - degradation parameter
+LPC_flow_mod,T,LPC flow modifier,-,float64,Continuous,Excluded - degradation parameter
+HPC_eff_mod,T,HPC efficiency modifier,-,float64,Continuous,Excluded - degradation parameter
+HPC_flow_mod,T,HPC flow modifier,-,float64,Continuous,Excluded - degradation parameter
+HPT_eff_mod,T,HPT efficiency modifier,-,float64,Continuous,Excluded - degradation parameter
+HPT_flow_mod,T,HPT flow modifier,-,float64,Continuous,Excluded - degradation parameter
+LPT_eff_mod,T,LPT efficiency modifier,-,float64,Continuous,Excluded - degradation parameter
+LPT_flow_mod,T,LPT flow modifier,-,float64,Continuous,Excluded - degradation parameter
+RUL,Y,Remaining useful life,cycles,int64,Discrete,Target

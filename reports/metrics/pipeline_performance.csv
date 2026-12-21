@@ -1,0 +1,11 @@
+Metric,Value
+Total development observations,5263447.0
+Number of variables,47.0
+Chunk size,100000.0
+Number of chunks,53.0
+Sample memory before (MB),3.7601
+Sample memory after (MB),1.7601
+Sample memory reduction (%),53.19
+Parquet file size (MB),926.39
+Execution time (seconds),34.46
+Throughput (rows/second),152734.32
