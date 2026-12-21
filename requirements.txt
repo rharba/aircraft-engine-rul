@@ -1,0 +1,18 @@
+# Data manipulation
+numpy
+pandas
+
+# Data ingestion and storage
+h5py
+pyarrow
+
+# Data visualization
+matplotlib
+seaborn
+
+# Statistical analysis
+scipy
+statsmodels
+
+# Jupyter Notebook
+ipykernel
