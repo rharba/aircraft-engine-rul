@@ -1,0 +1,7 @@
+Category,Total_Rules,Total_Checks,Total_Violations,Compliance_Rate
+Fuel Flow,1,5263447,0,100.0
+Pressure,9,47371023,0,100.0
+Rotational Speed,2,10526894,0,100.0
+Temperature,6,31580682,0,100.0
+Flight Conditions,4,21053788,0,100.0
+Thermodynamic Consistency,10,52634470,0,100.0

@@ -1,0 +1,9 @@
+Validation_Check,Scope,Total_Checks,Violations,Compliance_Rate,Status
+Integer Validation,Data Types,2,0,100.0,PASS
+Non-Negative and Complete RUL,Observations,5263447,0,100.0,PASS
+Conversion Integrity,Observations,5263447,0,100.0,PASS
+Within-Cycle Consistency,Flight Cycles,446,0,100.0,PASS
+RUL Monotonicity,Transitions,440,0,100.0,PASS
+Mathematical Consistency,Flight Cycles,446,0,100.0,PASS
+End-of-Life Validation,Engines,6,0,100.0,PASS
+Feature Eligibility,Variables,47,0,100.0,PASS

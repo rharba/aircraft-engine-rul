@@ -1,0 +1,9 @@
+KPI,Value
+Total Quality Dimensions,8
+Passed Dimensions,7
+Warning Dimensions,1
+Failed Dimensions,0
+Pass Rate (%),87.5
+Warning Rate (%),12.5
+Failure Rate (%),0.0
+Overall Quality Status,WARNING

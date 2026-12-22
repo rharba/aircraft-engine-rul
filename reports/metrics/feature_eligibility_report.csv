@@ -1,0 +1,48 @@
+Variable,Category,Role,Eligible_For_Model,Reason
+unit,Engine Identifier,Grouping,False,Engine-level dataset partitioning
+cycle,Temporal Index,Time Index,False,Chronological ordering
+Fc,Flight Class,Excluded,False,Constant in DS02 development data
+hs,Health State,Excluded,False,Privileged health information
+alt,Flight Condition,Predictor,True,Observable operating condition
+Mach,Flight Condition,Predictor,True,Observable operating condition
+TRA,Flight Condition,Predictor,True,Observable operating condition
+T2,Flight Condition,Predictor,True,Observable operating condition
+T24,Physical Sensor,Predictor,True,Observable sensor measurement
+T30,Physical Sensor,Predictor,True,Observable sensor measurement
+T48,Physical Sensor,Predictor,True,Observable sensor measurement
+T50,Physical Sensor,Predictor,True,Observable sensor measurement
+P15,Physical Sensor,Predictor,True,Observable sensor measurement
+P2,Physical Sensor,Predictor,True,Observable sensor measurement
+P21,Physical Sensor,Predictor,True,Observable sensor measurement
+P24,Physical Sensor,Predictor,True,Observable sensor measurement
+Ps30,Physical Sensor,Predictor,True,Observable sensor measurement
+P40,Physical Sensor,Predictor,True,Observable sensor measurement
+P50,Physical Sensor,Predictor,True,Observable sensor measurement
+Nf,Physical Sensor,Predictor,True,Observable sensor measurement
+Nc,Physical Sensor,Predictor,True,Observable sensor measurement
+Wf,Physical Sensor,Predictor,True,Observable sensor measurement
+T40,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+P30,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+P45,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+W21,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+W22,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+W25,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+W31,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+W32,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+W48,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+W50,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+SmFan,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+SmLPC,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+SmHPC,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+phi,Virtual Sensor,Excluded,False,Unavailable in baseline deployment
+fan_eff_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+fan_flow_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+LPC_eff_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+LPC_flow_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+HPC_eff_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+HPC_flow_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+HPT_eff_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+HPT_flow_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+LPT_eff_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+LPT_flow_mod,Degradation Parameter,Excluded,False,Privileged simulation information
+RUL,Target Variable,Target,False,Prediction target

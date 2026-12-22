@@ -1,0 +1,9 @@
+Category,Metric,Value,Status
+Missing Values,Missing entries,0,PASS
+Infinite Values,Infinite entries,0,PASS
+Duplicate Detection,Exact duplicate rows,0,PASS
+Constant Features,Constant variables,8,WARNING
+Near-Zero Variance,Dominant frequency >= 99%,0,PASS
+Physical Consistency,Physical rule violations,0,PASS
+Temporal Consistency,Failed temporal checks,0,PASS
+RUL Integrity,Failed RUL validation rules,0,PASS

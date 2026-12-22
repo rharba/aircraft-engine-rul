@@ -1,0 +1,11 @@
+Rule_ID,Description,Condition,Total_Rows,Missing_Rows,Violations,Violation_Rate,Compliance_Rate
+R1,Temperature increase across LPC,T24 > T2,5263447,0,0,0.0,100.0
+R2,Temperature increase across HPC,T30 > T24,5263447,0,0,0.0,100.0
+R3,Temperature increase during combustion,T40 > T30,5263447,0,0,0.0,100.0
+R4,Temperature decrease across HPT,T40 > T48,5263447,0,0,0.0,100.0
+R5,Temperature decrease across LPT,T48 > T50,5263447,0,0,0.0,100.0
+R6,Pressure increase during compression,P24 > P2,5263447,0,0,0.0,100.0
+R7,Pressure increase across HPC,P30 > P24,5263447,0,0,0.0,100.0
+R8,Total versus static pressure,P30 >= Ps30,5263447,0,0,0.0,100.0
+R9,Combustion chamber pressure loss,P30 > P40,5263447,0,0,0.0,100.0
+R10,Pressure decrease across turbines,P40 > P45 AND P45 > P50,5263447,0,0,0.0,100.0
