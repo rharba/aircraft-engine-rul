@@ -8,3 +8,4 @@ scipy
 statsmodels
 ipykernel
 duckdb
+scikit-learn
