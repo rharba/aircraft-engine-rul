@@ -1,0 +1,19 @@
+Variable,Group,Description,Unit,Storage dtype,Statistical type,ML Role,Sensor_Family
+Wf,X_s,Fuel flow,lb/s,float64,Continuous,Feature,Fuel Flow
+alt,W,Flight altitude,ft,float64,Continuous,Feature,Operating Conditions
+Mach,W,Flight Mach number,-,float64,Continuous,Feature,Operating Conditions
+TRA,W,Throttle-resolver angle,%,float64,Continuous,Feature,Operating Conditions
+T2,W,Total temperature at fan inlet,°R,float64,Continuous,Feature,Operating Conditions
+P15,X_s,Total pressure in bypass duct,psia,float64,Continuous,Feature,Pressure
+P2,X_s,Total pressure at fan inlet,psia,float64,Continuous,Feature,Pressure
+P21,X_s,Total pressure at fan outlet,psia,float64,Continuous,Feature,Pressure
+P24,X_s,Total pressure at LPC outlet,psia,float64,Continuous,Feature,Pressure
+Ps30,X_s,Static pressure at HPC outlet,psia,float64,Continuous,Feature,Pressure
+P40,X_s,Total pressure at burner outlet,psia,float64,Continuous,Feature,Pressure
+P50,X_s,Total pressure at LPT outlet,psia,float64,Continuous,Feature,Pressure
+Nf,X_s,Physical fan speed,rpm,float64,Continuous,Feature,Rotational Speed
+Nc,X_s,Physical core speed,rpm,float64,Continuous,Feature,Rotational Speed
+T24,X_s,Total temperature at LPC outlet,°R,float64,Continuous,Feature,Temperature
+T30,X_s,Total temperature at HPC outlet,°R,float64,Continuous,Feature,Temperature
+T48,X_s,Total temperature at HPT outlet,°R,float64,Continuous,Feature,Temperature
+T50,X_s,Total temperature at LPT outlet,°R,float64,Continuous,Feature,Temperature
