@@ -1,4 +1,3 @@
-
 """Unit tests for operating condition normalization."""
 
 import numpy as np
@@ -101,7 +100,8 @@ def test_residual_calculation(operating_data, normalizer):
 
 
 def test_operating_effect_reduction(
-    operating_data, normalizer
+    operating_data,
+    normalizer
 ):
     """Verify reduction of operating-driven sensor variance."""
 
@@ -116,7 +116,8 @@ def test_operating_effect_reduction(
 
 
 def test_no_refitting_on_validation(
-    operating_data, normalizer
+    operating_data,
+    normalizer
 ):
     """Ensure validation data cannot modify fitted parameters."""
 
@@ -138,19 +139,23 @@ def test_no_refitting_on_validation(
     normalizer.transform(validation)
 
     np.testing.assert_array_equal(
-        scaler.mean_, original_mean
+        scaler.mean_,
+        original_mean
     )
 
     np.testing.assert_array_equal(
-        scaler.scale_, original_scale
+        scaler.scale_,
+        original_scale
     )
 
     np.testing.assert_array_equal(
-        ridge.coef_, original_coef
+        ridge.coef_,
+        original_coef
     )
 
     np.testing.assert_array_equal(
-        ridge.intercept_, original_intercept
+        ridge.intercept_,
+        original_intercept
     )
 
 

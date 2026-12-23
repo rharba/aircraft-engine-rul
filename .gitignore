@@ -45,3 +45,13 @@ mlartifacts/
 # Operating system
 .DS_Store
 Thumbs.db
+# MLflow experiment tracking
+.mlflow-local/
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# Optuna studies
+optuna.db
+optuna.db-*

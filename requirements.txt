@@ -9,3 +9,14 @@ statsmodels
 ipykernel
 duckdb
 scikit-learn
+# Machine Learning
+xgboost
+
+# Experiment Tracking
+mlflow
+
+# Hyperparameter Optimization
+optuna
+
+# Model Explainability
+shap
